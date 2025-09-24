@@ -1,0 +1,35 @@
+pandas
+matplotlib
+seaborn
+streamlit
+wordcloud
+
+## Introduction:
+This project analyzes the CORD-19 dataset, which contains metadata of COVID-19 related research papers. We aim to extract insights related to publication trends, the most active journals, and frequently occurring words in the titles of research papers.
+
+## Methodology:
+1. Loaded and cleaned the dataset using Pandas.
+2. Removed rows with missing values in essential columns.
+3. Converted the 'publish_time' column to datetime format and extracted the publication year.
+4. Added a new column for abstract word count.
+
+## Key Findings:
+- The majority of COVID-19 research papers were published in 2020 and 2021.
+- "Nature", "Science", and "PLoS One" are among the top journals publishing COVID-19 research.
+- The most common words in paper titles include "COVID", "SARS-CoV-2", and "vaccine".
+
+## Visualizations:
+- A bar chart shows the distribution of publications over the years.
+- A word cloud visualizes the most common words used in the titles of COVID-19 research papers.
+
+## Challenges:
+One challenge was dealing with missing data, particularly in the 'publish_time' and 'title' columns. I handled missing values by dropping rows with these missing values and converting the 'publish_time' to datetime format.
+
+
+### Dataset
+This app uses the CORD-19 `metadata.csv` dataset.
+Due to its large size (>1 GB), it is not included in this repository.
+You can download it here: [link to dataset].
+
+Once downloaded, place it in the project folder and run `app.py`.
+
